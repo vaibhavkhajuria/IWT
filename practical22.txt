@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Transforms, Transitions and Animations</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #263238; color: #fff;
+           text-align: center; margin: 0; }
+    h1 { padding: 18px; margin: 0; }
+    .row { display: flex; justify-content: center; gap: 28px; padding: 22px; }
+    /* ---- Transitions + transforms ---- */
+    .card { width: 190px; height: 90px; padding-top: 40px; border-radius: 10px;
+            font-weight: bold; background: linear-gradient(135deg, #ef5350, #b71c1c);
+            transition: transform 0.5s, box-shadow 0.5s, background 0.5s; }
+    .card:hover { transform: rotate(-6deg) scale(1.15);
+                  box-shadow: 0 12px 24px rgba(0, 0, 0, .6); }
+    .skew:hover { transform: skewX(-12deg) translateY(-10px); }
+    .flip:hover { transform: rotateY(180deg); background: #42a5f5; }
+    /* ---- Keyframe animations ---- */
+    @keyframes bounce { 0%, 100% { transform: translateY(0); }
+                        50% { transform: translateY(-45px); } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes pulse { 50% { transform: scale(1.2); opacity: .6; } }
+    @keyframes slide { from { margin-left: -300px; opacity: 0; }
+                       to { margin-left: 0; opacity: 1; } }
+    .banner { background: #8e24aa; padding: 14px; animation: slide 2s ease-out 1; }
+    .ball { width: 70px; height: 70px; background: #ffca28; border-radius: 50%;
+            animation: bounce 1.2s infinite ease-in-out; }
+    .loader { width: 70px; height: 70px; border: 8px solid #eee; border-radius: 50%;
+              border-top-color: #29b6f6; animation: spin 1s linear infinite; }
+    .btn { background: #66bb6a; border: 0; padding: 16px 30px; font-size: 18px;
+           border-radius: 30px; color: #fff; animation: pulse 1.5s infinite; }
+  </style>
+</head>
+<body>
+  <h1>CSS3 Transforms, Transitions and Animations</h1>
+  <div class="banner">Slide-in banner using @keyframes</div>
+  <div class="row">
+    <div class="card">Rotate + Scale</div>
+    <div class="card skew">Skew + Translate</div>
+    <div class="card flip">Flip (rotateY)</div>
+  </div>
+  <div class="row">
+    <div class="ball"></div><div class="loader"></div>
+    <button class="btn">Pulse Button</button>
+  </div>
+</body>
+</html>
