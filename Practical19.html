@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portal - Bootstrap</title>
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <style>
+    /* CSS-only navbar toggle (replaces Bootstrap's JavaScript collapse) */
+    .nav-check { position: absolute; opacity: 0; pointer-events: none; }
+    .navbar-toggler { cursor: pointer; }
+    .nav-check:focus-visible + .navbar-toggler { box-shadow: 0 0 0 .25rem; }
+    .nav-check:checked ~ .navbar-collapse { display: block; }
+  </style>
+</head>
+<body>
+  <!-- Responsive navbar : collapses into a toggle button on small screens -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Student Portal</a>
+      <!-- hidden checkbox + label act as the toggle button (no JavaScript) -->
+      <input type="checkbox" id="nav-check" class="nav-check" aria-label="Toggle navigation">
+      <label for="nav-check" class="navbar-toggler">
+        <span class="navbar-toggler-icon"></span>
+      </label>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#login">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="container my-4">
+    <h2 id="courses" class="mb-3">My Courses</h2>
+    <div class="row g-3">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm"><div class="card-body">
+          <h5 class="card-title">Web Technologies</h5>
+          <p class="card-text">26CSE0106 - HTML5, CSS3 and Bootstrap.</p>
+          <a href="#" class="btn btn-primary">Open</a></div></div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm"><div class="card-body">
+          <h5 class="card-title">Linear Algebra &amp; Calculus</h5>
+          <p class="card-text">26APS1101 - Matrices and derivatives.</p>
+          <a href="#" class="btn btn-outline-primary">Open</a></div></div>
+      </div>
+      <div class="col-12 col-lg-4">
+        <form id="login" class="card card-body shadow-sm">
+          <h5>Student Login</h5>
+          <input type="text" class="form-control mb-2" placeholder="Roll number">
+          <input type="password" class="form-control mb-2" placeholder="Password">
+          <button class="btn btn-success w-100">Login</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
