@@ -1,0 +1,14 @@
+# ---- Maintenance tasks performed on the deployed website ----
+# 1. Update content (index.html)
+#    - Tech Fest 2025 ... open till 10 March 2025
+#    + Tech Fest 2026 ... registrations are now open
+# 2. Correct broken links
+#    nav: events.htm -> events.html     nav: contct.html -> contact.html
+#    contact.html: images/logo.png -> logo.png (file added to the repository)
+# 3. Re-run the link checker:  python linkcheck.py site
+# 4. Validate HTML and CSS (W3C validator), check accessibility (alt text, labels,
+#    headings, contrast) and test responsive behaviour at 1366px, 768px and 375px
+# 5. Publish the changes
+git add .
+git commit -m "Maintenance: update content and fix broken links"
+git push origin main
