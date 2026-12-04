@@ -1,0 +1,6 @@
+Optimization results (file sizes before -> after)
+hero.png -> hero-1200.webp    3857.4 KB -> 12.5 KB
+g1.png -> g1-400.webp         1149.9 KB -> 2.2 KB
+g2.png -> g2-400.webp         1064.2 KB -> 1.4 KB
+g3.png -> g3-400.webp         1109.2 KB -> 1.9 KB
+styles.css -> styles.min.css  966 B -> 689 B
