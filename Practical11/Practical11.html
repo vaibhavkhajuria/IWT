@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Types Demo</title>
+  <!-- 1. EXTERNAL CSS : linked from style.css -->
+  <link rel="stylesheet" href="style.css">
+  <!-- 2. INTERNAL CSS : written inside the <style> tag -->
+  <style>
+    h2 { color: #1b5e20; font-family: Georgia, serif; font-size: 24px; }
+    .box { background-color: #fff3e0; padding: 1em; width: 80%; border: 2px dashed orange; }
+    #special { color: rgb(183, 28, 28); font-size: 1.3rem; letter-spacing: 2px; }
+  </style>
+</head>
+<body>
+  <h1>CSS Demonstration</h1>
+  <!-- 3. INLINE CSS : written inside the style attribute -->
+  <p style="color: blue; font-size: 18px; text-align: center;">
+    This paragraph uses inline CSS.
+  </p>
+  <h2>Internal CSS Heading</h2>
+  <div class="box">
+    <p>Selectors used: element, class (.box) and id (#special).</p>
+    <p id="special">Units: px, em, rem, % and vw - colors: name, hex, rgb, hsl.</p>
+    <p class="note">Typography and text styling: font-family, weight, spacing, shadow.</p>
+  </div>
+</body>
+</html>
