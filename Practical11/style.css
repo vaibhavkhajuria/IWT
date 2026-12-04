@@ -1,0 +1,19 @@
+/* style.css - external stylesheet */
+body {
+  background-color: #fafafa;
+  font-family: "Trebuchet MS", sans-serif;
+  margin: 30px;
+}
+h1 {
+  color: #b71c1c;
+  text-align: center;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 4px #bbb;
+}
+.note {
+  color: hsl(210, 70%, 35%);
+  font-weight: bold;
+  font-style: italic;
+  line-height: 1.8;
+  text-decoration: underline;
+}
