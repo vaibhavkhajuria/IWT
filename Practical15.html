@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport meta tag: makes the page scale correctly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily News Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; font-size: 1rem; background: #f2f2f2; }
+    header { background: #0d47a1; color: #fff; padding: 2vh 4vw; }          /* vw / vh units */
+    header h1 { margin: 0; font-size: 2rem; }                               /* rem unit */
+    .grid { display: grid; grid-template-columns: 1fr; gap: 16px; padding: 4%; }  /* mobile */
+    .news { background: #fff; padding: 14px; border-radius: 6px; }
+    .news h2 { font-size: 1.15em; margin-top: 0; color: #0d47a1; }
+    .hero { grid-column: 1 / -1; background: #0d47a1; color: #fff; }
+    .hero h2 { color: #fff; font-size: 1.6em; }
+    @media (min-width: 600px) {          /* tablet */
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 992px) {          /* desktop */
+      .grid { grid-template-columns: repeat(3, 1fr); }
+      header h1 { font-size: 2.6rem; }
+    }
+    @media (max-width: 400px) {          /* small phones */
+      header h1 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Daily News Portal</h1><p>Latest headlines for every screen</p></header>
+  <div class="grid">
+    <div class="news hero"><h2>Campus Tech Fest Begins Today</h2>
+      <p>Hundreds of students take part in coding, robotics and web design events.</p></div>
+    <div class="news"><h2>New Labs Open</h2><p>Modern computer labs are ready.</p></div>
+    <div class="news"><h2>Sports Week</h2><p>Inter-department matches start on Monday.</p></div>
+    <div class="news"><h2>Exam Schedule</h2><p>CAT-3 timetable is now online.</p></div>
+    <div class="news"><h2>Workshop</h2><p>Hands-on workshop on responsive web design.</p></div>
+    <div class="news"><h2>Placement News</h2><p>Top companies visit this month.</p></div>
+  </div>
+</body>
+</html>

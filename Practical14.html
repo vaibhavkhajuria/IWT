@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food Menu - Flexbox</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #fff8e1; }
+    header { background: #e65100; color: #fff; padding: 18px; text-align: center; }
+    .menu {
+      display: flex;              /* flex container */
+      flex-direction: row;        /* direction of the main axis */
+      flex-wrap: wrap;            /* items move to next line */
+      justify-content: center;    /* alignment on main axis */
+      align-items: stretch;       /* alignment on cross axis */
+      gap: 18px;                  /* spacing between items */
+      padding: 24px;
+    }
+    .item { flex: 1 1 240px; max-width: 280px; background: #fff; border-radius: 10px;
+            overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+    .pic { height: 110px; }
+    .info { padding: 12px 16px; }
+    .row { display: flex; justify-content: space-between; align-items: center; }
+    .price { color: #e65100; font-weight: bold; }
+    .p1 { background: #ef6c00; } .p2 { background: #c62828; } .p3 { background: #6a1b9a; }
+    .p4 { background: #2e7d32; } .p5 { background: #00838f; } .p6 { background: #5d4037; }
+  </style>
+</head>
+<body>
+  <header><h1>Campus Cafe Menu</h1></header>
+  <div class="menu">
+    <div class="item"><div class="pic p1"></div><div class="info">
+      <div class="row"><h3>Veg Burger</h3><span class="price">Rs. 99</span></div>
+      <p>Crispy patty with fresh veggies.</p></div></div>
+    <div class="item"><div class="pic p2"></div><div class="info">
+      <div class="row"><h3>Margherita Pizza</h3><span class="price">Rs. 249</span></div>
+      <p>Cheese, tomato and basil.</p></div></div>
+    <div class="item"><div class="pic p3"></div><div class="info">
+      <div class="row"><h3>Pasta Alfredo</h3><span class="price">Rs. 179</span></div>
+      <p>Creamy white sauce pasta.</p></div></div>
+    <div class="item"><div class="pic p4"></div><div class="info">
+      <div class="row"><h3>Paneer Wrap</h3><span class="price">Rs. 119</span></div>
+      <p>Spicy paneer in a soft wrap.</p></div></div>
+    <div class="item"><div class="pic p5"></div><div class="info">
+      <div class="row"><h3>Cold Coffee</h3><span class="price">Rs. 79</span></div>
+      <p>Chilled coffee with ice cream.</p></div></div>
+    <div class="item"><div class="pic p6"></div><div class="info">
+      <div class="row"><h3>Brownie</h3><span class="price">Rs. 69</span></div>
+      <p>Warm chocolate brownie.</p></div></div>
+  </div>
+</body>
+</html>

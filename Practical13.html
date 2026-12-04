@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Cards - Box Model</title>
+  <style>
+    * { box-sizing: border-box; }   /* width includes padding and border */
+    body { font-family: Arial, sans-serif; background: #eceff1; margin: 0; padding: 20px; }
+    h1 { text-align: center; margin-bottom: 24px; }
+    .cards { text-align: center; }
+    .card {
+      display: inline-block;
+      width: 250px;                 /* width */
+      height: 340px;                /* height */
+      margin: 12px;                 /* outside space */
+      padding: 16px;                /* inside space */
+      border: 2px solid #b71c1c;    /* border */
+      border-radius: 10px;
+      background-color: #ffffff;    /* background */
+      vertical-align: top;
+      text-align: left;
+    }
+    .img { height: 150px; border-radius: 6px; margin-bottom: 12px; }
+    .a { background: linear-gradient(135deg, #ef5350, #b71c1c); }
+    .b { background: linear-gradient(135deg, #42a5f5, #0d47a1); }
+    .c { background: linear-gradient(135deg, #66bb6a, #1b5e20); }
+    .price { color: #b71c1c; font-size: 22px; font-weight: bold; }
+    .buy { background: #b71c1c; color: #fff; padding: 8px 20px; border: 0; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Our Products</h1>
+  <div class="cards">
+    <div class="card"><div class="img a"></div>
+      <h3>Wireless Headphones</h3><p>Bluetooth 5.0, 20-hour battery.</p>
+      <p class="price">Rs. 1,499</p><button class="buy">Buy Now</button></div>
+    <div class="card"><div class="img b"></div>
+      <h3>Smart Watch</h3><p>Heart-rate and sleep tracking.</p>
+      <p class="price">Rs. 2,299</p><button class="buy">Buy Now</button></div>
+    <div class="card"><div class="img c"></div>
+      <h3>Laptop Backpack</h3><p>Water-resistant, 25 L capacity.</p>
+      <p class="price">Rs. 899</p><button class="buy">Buy Now</button></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #f3f4f6; }
+    nav { background: #b71c1c; padding: 12px 24px; display: flex; gap: 20px; }
+    nav a { color: #fff; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 900px; margin: 20px auto; padding: 0 16px; }
+    .card { background: #fff; padding: 16px 20px; margin-bottom: 16px; border-radius: 8px; }
+    .btn { background: #b71c1c; color: #fff; border: 0; padding: 8px 18px;
+           border-radius: 4px; cursor: pointer; }
+    .btn:hover { background: #8e1616; }
+    input, textarea { width: 100%; padding: 8px; margin: 6px 0 10px; }
+
+    /* Feedback messages (CSS only, no JavaScript) */
+    .msg { padding: 10px; border-radius: 4px; display: none; }
+    .ok { background: #d4edda; color: #155724; } .err { background: #f8d7da; color: #721c24; }
+    /* success message: shown when the form is submitted to #thanks (:target) */
+    #thanks:target { display: block; }
+    /* error message: shown while a typed value is invalid (:has + :invalid) */
+    form:has(:invalid:not(:placeholder-shown)) .err { display: block; }
+    /* highlight invalid fields */
+    input:invalid:not(:placeholder-shown),
+    textarea:invalid:not(:placeholder-shown) { border: 2px solid #c62828; }
+  </style>
+</head>
+<body>
+  <nav><a href="#home">Home</a><a href="#courses">Courses</a>
+    <a href="#feedback">Feedback</a></nav>
+  <main>
+    <section id="home" class="card">
+      <h2>Welcome, Devam!</h2><p>Check your courses and share feedback from this portal.</p>
+      <button class="btn">View Time Table</button>
+    </section>
+    <section id="courses" class="card">
+      <h2>My Courses</h2><p>Introduction to Web Technologies (26CSE0106) - Group G-10</p>
+    </section>
+    <section id="feedback" class="card">
+      <h2>Feedback</h2>
+      <!-- "required" blocks an empty submit; a valid submit goes to #thanks -->
+      <form id="fb" action="#thanks" method="get">
+        <label for="mail">Email</label>
+        <input type="email" id="mail" name="mail" placeholder="you@example.com" required>
+        <label for="txt">Message</label>
+        <textarea id="txt" name="txt" rows="3" required
+                  placeholder="Write your feedback here"></textarea>
+        <p class="msg err">Please fill in all fields correctly.</p>
+        <button class="btn" type="submit">Send Feedback</button>
+      </form>
+      <p id="thanks" class="msg ok">Thank you! Your feedback has been submitted.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration with Validation</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f4; }
+    form { width: 440px; margin: 16px auto; background: #fff; padding: 20px;
+           border-radius: 8px; }
+    label { display: block; margin-top: 10px; font-weight: bold; }
+    input, select { width: 100%; padding: 6px; box-sizing: border-box; }
+    input:valid:not(:placeholder-shown) { border: 2px solid #2e7d32; }
+    input:invalid:not(:placeholder-shown) { border: 2px solid #c62828; }
+  </style>
+</head>
+<body>
+  <form action="#" method="post">
+    <h2>Student Registration (HTML5 Validation)</h2>
+    <label>Name (required, 3-30 characters)</label>
+    <input type="text" name="name" required minlength="3" maxlength="30"
+           placeholder="Full name">
+    <label>Email (type=email)</label>
+    <input type="email" name="email" required placeholder="name@example.com">
+    <label>Mobile (pattern: 10 digits starting 6-9)</label>
+    <input type="tel" name="mobile" required pattern="[6-9][0-9]{9}" placeholder="9876543210">
+    <label>Roll No. (pattern: 10 digits)</label>
+    <input type="text" name="roll" required pattern="[0-9]{10}" placeholder="2610990058">
+    <label>Age (min 17, max 30)</label>
+    <input type="number" name="age" min="17" max="30" required placeholder="18">
+    <label>Date of Birth (min / max)</label>
+    <input type="date" name="dob" min="1996-01-01" max="2009-12-31" required>
+    <label>Password (minlength 8)</label>
+    <input type="password" name="pass" required minlength="8"
+           placeholder="At least 8 characters">
+    <br><br>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

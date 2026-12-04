@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo-classes and Pseudo-elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; line-height: 1.6; }
+    /* ---------- Pseudo-classes ---------- */
+    a:link { color: #0d47a1; }
+    a:visited { color: #6a1b9a; }
+    a:hover { color: #fff; background: #0d47a1; padding: 2px 6px; }
+    .btn:hover { background: #1b5e20; transform: scale(1.05); }
+    .btn:active { background: #000; }
+    input:focus { outline: none; border: 2px solid #ff6f00; background: #fff8e1; }
+    li:first-child { font-weight: bold; color: #b71c1c; }
+    li:last-child { font-style: italic; }
+    li:nth-child(even) { background: #eeeeee; }
+    li:not(:last-child) { border-bottom: 1px dashed #999; }
+    /* ---------- Pseudo-elements ---------- */
+    h1::before { content: "[ "; color: #b71c1c; }
+    h1::after { content: " ]"; color: #b71c1c; }
+    p::first-letter { font-size: 2.2em; color: #b71c1c; float: left; margin-right: 6px; }
+    p::first-line { font-weight: bold; }
+    ::selection { background: #ffeb3b; }
+    .required::after { content: " *"; color: red; }   /* functional content */
+    .tag::before { content: "NEW"; background: #2e7d32; color: #fff; font-size: 11px;
+                   padding: 2px 6px; margin-right: 8px; border-radius: 3px; }
+    .btn { background: #2e7d32; color: #fff; border: 0; padding: 10px 22px; transition: .3s; }
+  </style>
+</head>
+<body>
+  <h1>CSS Pseudo Demo</h1>
+  <p>Pseudo-elements style a part of an element, such as its first letter or first line, and
+  can insert content without changing the HTML.</p>
+  <p>Visit <a href="https://www.chitkara.edu.in">Chitkara University</a> (hover the link).</p>
+  <label class="required">Name</label> <input type="text" placeholder="Click here (focus)">
+  <ul>
+    <li>First item (first-child)</li><li>Second item (even)</li>
+    <li class="tag">Third item with ::before tag</li><li>Last item (last-child)</li>
+  </ul>
+  <button class="btn">Hover Me</button>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile - CSS Selectors</title>
+  <style>
+    body { font-family: Arial, sans-serif; color: #333; margin: 30px; } /* inheritance */
+    h1 { color: #b71c1c; }                              /* element selector */
+    .skill { color: #0d47a1; font-weight: bold; }       /* class selector */
+    #name { font-size: 28px; }                          /* ID selector */
+    a[href^="https"] { color: green; }                  /* attribute selector */
+    a[target="_blank"] { text-decoration: none; }
+    ul.skills li { color: purple; }                     /* combined selector */
+    ul.skills li.skill { color: orange; }               /* higher specificity */
+    p.bio, p.note { background: #eef; padding: 6px; }   /* grouping selector */
+    div p { margin-left: 10px; }                        /* descendant selector */
+    div > p.first { border-left: 4px solid red; }       /* child selector */
+    p { color: gray; }                                  /* specificity: 0-0-1 (lowest) */
+    .bio { color: black; }                              /* specificity: 0-1-0 */
+    #bio-text { color: crimson; }                       /* specificity: 1-0-0 (highest) */
+  </style>
+</head>
+<body>
+  <h1>Student Profile</h1>
+  <div>
+    <p id="name">Devam Ahuja</p>
+    <p class="first bio" id="bio-text">Roll No. 2610990325 | Group G-10 | B.E. (CSE)</p>
+    <p class="note">This paragraph inherits the font and uses the class selector.</p>
+  </div>
+  <h3>Skills</h3>
+  <ul class="skills">
+    <li>HTML</li>
+    <li class="skill">CSS</li>
+    <li class="skill">JavaScript</li>
+  </ul>
+  <p>Visit: <a href="https://www.chitkara.edu.in" target="_blank">Chitkara University</a></p>
+</body>
+</html>
