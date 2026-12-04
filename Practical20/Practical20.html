@@ -1,0 +1,38 @@
+<!DOCTYPE html> <!-- FIX 1: DOCTYPE added -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8"> <!-- FIX 2: charset + title added -->
+  <title>Chitkara College Website</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; }
+    .header { background: #b71c1c; color: white; padding: 20px; text-align: center; }
+    /* FIX 3: 'backgrond' -> 'background' and 'colour' -> 'color' (invalid properties) */
+    .nav { background: #333; list-style: none; margin: 0; padding: 0; display: flex; }
+    /* FIX 4: floats replaced by flexbox so the menu aligns and the layout does not collapse */
+    .nav li { padding: 12px 18px; }
+    .nav a { color: white; text-decoration: none; }
+    .content { margin: 0 auto; width: 80%; padding: 20px; display: flex; gap: 2%; }
+    /* FIX 5: missing colon in 'padding: 20px' added */
+    .box { flex: 1; background: #eee; padding: 12px; }
+    .box img { max-width: 100%; }
+    .footer { background: #b71c1c; color: #fff; text-align: center; padding: 14px; }
+  </style>
+</head>
+<body>
+  <div class="header"><h1>Chitkara College Website</h1></div> <!-- FIX 6: </h2> -> </h1> -->
+  <ul class="nav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li> <!-- FIX 7: about.htm -> about.html -->
+    <li><a href="contact.html">Contact</a></li> <!-- FIX 8: contct.html -> contact.html -->
+  </ul>
+  <div class="content">
+    <div class="box"><h3>Courses</h3><p>B.E. CSE, ECE and AI programmes.</p></div>
+    <div class="box"><h3>Events</h3><p>Tech Fest and Sports Week.</p></div>
+    <div class="box"><h3>Campus</h3>
+      <img src="images/campus.jpg" alt="Campus building">
+      <!-- FIX 9: path image/ -> images/ and alt text added -->
+    </div>
+  </div> <!-- FIX 10: closing </div> -->
+  <div class="footer">&copy; 2026 Chitkara University</div>
+</body>
+</html>
