@@ -1,0 +1,17 @@
+Practical No.: 1
+File: Practical_1.html
+
+Aim:
+To understand the client-server architecture and observe the HTTP request-response cycle.
+
+Tools / Technologies:
+HTML5, CSS, Browser Developer Tools
+
+Description:
+A simple page is opened in the browser, which sends an HTTP GET request to the server. The Network tab of the Developer Tools (F12) is used to observe the request and response, and a hyperlink to an external site sends a second GET request.
+
+Concepts Used:
+Client-server model, HTTP GET request/response, Network tab, hyperlink (target=_blank), internal CSS
+
+How to Run:
+Open Practical_1.html in a web browser (keep the other files in this folder alongside it).
