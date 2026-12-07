@@ -1,0 +1,17 @@
+Practical No.: 24
+File: Practical_24.html
+
+Aim:
+To develop a complete responsive college website using Bootstrap.
+
+Tools / Technologies:
+HTML5, CSS3, Bootstrap 5.3 (CDN)
+
+Description:
+A mini project with a sticky collapsible navbar, hero section, course cards with hover effects, an events list with badges, a contact form, smooth scrolling and a footer.
+
+Concepts Used:
+Bootstrap navbar/collapse, grid, cards, list-group, badges, forms, smooth scroll, CSS hover effects
+
+How to Run:
+Open Practical_24.html in a web browser (keep the other files in this folder alongside it).
