@@ -1,0 +1,17 @@
+Practical No.: 19
+File: Practical_19.html
+
+Aim:
+To build a student portal using Bootstrap components.
+
+Tools / Technologies:
+HTML5, CSS3, Bootstrap 5.3 (CDN)
+
+Description:
+A responsive student portal using the Bootstrap navbar (collapsible), alert, cards, striped table with badges and form controls (form-control, form-select, textarea, buttons).
+
+Concepts Used:
+navbar, alert, card, table-striped, badge, form-control/form-select, grid, Bootstrap JS bundle
+
+How to Run:
+Open Practical_19.html in a web browser (keep the other files in this folder alongside it).
