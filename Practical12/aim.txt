@@ -1,0 +1,17 @@
+Practical No.: 12
+File: Practical_12.html
+
+Aim:
+To understand CSS selector specificity and inheritance.
+
+Tools / Technologies:
+HTML5, CSS3
+
+Description:
+A student profile page showing which rule wins when element, class, ID and inline styles target the same element, with a priority table. A card box shows how colour and font style are inherited by child elements. Flexbox is used for the Skills and Goals columns.
+
+Concepts Used:
+Element/class/ID/inline specificity, inheritance (inherit), descendant selectors, flexbox columns, table styling
+
+How to Run:
+Open Practical_12.html in a web browser (keep the other files in this folder alongside it).
