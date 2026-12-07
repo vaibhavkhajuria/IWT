@@ -1,0 +1,17 @@
+Practical No.: 8
+File: Practical_8.html
+
+Aim:
+To use meta tags and the head section for proper page setup and SEO.
+
+Tools / Technologies:
+HTML5
+
+Description:
+A course landing page whose head section contains charset, viewport, description and keywords meta tags, a favicon link and a title, followed by a structured body with header, nav, main and sections.
+
+Concepts Used:
+meta charset, viewport, description, keywords, link rel=icon, title, semantic layout, in-page navigation
+
+How to Run:
+Open Practical_8.html in a web browser (keep the other files in this folder alongside it).
