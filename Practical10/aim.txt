@@ -1,0 +1,17 @@
+Practical No.: 10
+File: Practical_10.html
+
+Aim:
+To group related portal content using fieldset and legend.
+
+Tools / Technologies:
+HTML5
+
+Description:
+The student portal from the previous practical is reorganised so that each section (dashboard, courses, attendance, feedback) is wrapped in a fieldset with a legend.
+
+Concepts Used:
+fieldset, legend, table, buttons, textarea, semantic tags, in-page links
+
+How to Run:
+Open Practical_10.html in a web browser (keep the other files in this folder alongside it).
