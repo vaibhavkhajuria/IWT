@@ -1,0 +1,17 @@
+Practical No.: 9
+File: Practical_9.html
+
+Aim:
+To build a college student portal page with buttons, tables and a feedback form.
+
+Tools / Technologies:
+HTML5
+
+Description:
+A portal page with a dashboard, a course section, an attendance table, buttons and a feedback form with a textarea, organised using header, nav, main, section, article and footer.
+
+Concepts Used:
+button, table with width attributes, form/textarea, label, semantic tags, hr, ordered list
+
+How to Run:
+Open Practical_9.html in a web browser (keep the other files in this folder alongside it).
