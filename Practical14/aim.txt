@@ -1,0 +1,17 @@
+Practical No.: 14
+File: Practical_14.html
+
+Aim:
+To create a flexible menu layout using CSS Flexbox.
+
+Tools / Technologies:
+HTML5, CSS3
+
+Description:
+A restaurant menu page using Flexbox for the navigation bar, menu item cards and price rows. A featured item grows twice as much as the others.
+
+Concepts Used:
+display:flex, flex-direction, flex-wrap, justify-content, align-items, gap, flex (grow/shrink/basis)
+
+How to Run:
+Open Practical_14.html in a web browser (keep the other files in this folder alongside it).
