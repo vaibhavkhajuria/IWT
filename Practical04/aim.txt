@@ -1,0 +1,17 @@
+Practical No.: 4
+File: Practical_4.html
+
+Aim:
+To create a course information page using lists, links and tables.
+
+Tools / Technologies:
+HTML5
+
+Description:
+A page listing major courses as nested ordered/unordered lists, a resources section with external hyperlinks, and a table giving course name, duration, content, instructor and credits.
+
+Concepts Used:
+Nested ol/ul lists, external links (target=_blank), table (tr, th, td), border/cellpadding/cellspacing, img, semantic tags
+
+How to Run:
+Open Practical_4.html in a web browser (keep the other files in this folder alongside it).
