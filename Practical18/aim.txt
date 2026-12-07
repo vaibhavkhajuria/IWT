@@ -1,0 +1,17 @@
+Practical No.: 18
+File: Practical_18.html
+
+Aim:
+To create a page layout using the Bootstrap grid system and utility classes.
+
+Tools / Technologies:
+HTML5, CSS3, Bootstrap 5.3 (CDN)
+
+Description:
+A club page laid out with Bootstrap's 12-column grid (container, row, col-*) that adapts across breakpoints, with utility classes for colour, spacing, borders, shadows and flex alignment, and buttons.
+
+Concepts Used:
+Bootstrap CDN, container, row/col breakpoints, gutters (g-3), utility classes, buttons
+
+How to Run:
+Open Practical_18.html in a web browser (keep the other files in this folder alongside it).
