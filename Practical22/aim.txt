@@ -1,0 +1,17 @@
+Practical No.: 22
+File: Practical_22.html
+
+Aim:
+To publish a static website using GitHub Pages.
+
+Tools / Technologies:
+HTML5, CSS3
+
+Description:
+A minimal static website (index.html) that is hosted on GitHub Pages. For publishing, this file is placed as index.html in a repository with Pages enabled (Settings > Pages).
+
+Concepts Used:
+Static website, GitHub repository, GitHub Pages deployment, index.html
+
+How to Run:
+Open Practical_22.html in a web browser (keep the other files in this folder alongside it).
