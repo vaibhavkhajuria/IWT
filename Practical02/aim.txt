@@ -1,0 +1,17 @@
+Practical No.: 2
+File: Practical_2.html
+
+Aim:
+To create a personal profile web page using basic HTML tags.
+
+Tools / Technologies:
+HTML5
+
+Description:
+A personal profile page with headings, paragraphs, ordered and unordered lists, text formatting (bold, italic, underline, mark), a profile image and a hyperlink to a LinkedIn profile.
+
+Concepts Used:
+Headings, paragraphs, ul/ol lists, b/i/u/mark, img with align and alt, anchor tag, body attributes (bgcolor, text)
+
+How to Run:
+Open Practical_2.html in a web browser (keep the other files in this folder alongside it).
