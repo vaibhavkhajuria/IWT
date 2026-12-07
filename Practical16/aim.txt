@@ -1,0 +1,17 @@
+Practical No.: 16
+File: Practical_16.html
+
+Aim:
+To use CSS pseudo-classes and pseudo-elements.
+
+Tools / Technologies:
+HTML5, CSS3
+
+Description:
+A page demonstrating pseudo-elements (::before, ::after, ::first-letter, ::first-line, ::selection, ::placeholder, content: attr()) and pseudo-classes (:link, :visited, :hover, :active, :focus, :disabled, :checked, :first-child, :last-child, :nth-child).
+
+Concepts Used:
+Pseudo-classes, pseudo-elements, attribute selector, generated content, form states
+
+How to Run:
+Open Practical_16.html in a web browser (keep the other files in this folder alongside it).
