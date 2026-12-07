@@ -1,0 +1,17 @@
+Practical No.: 6
+File: Practical_6.html
+
+Aim:
+To create a student registration form using different HTML form controls.
+
+Tools / Technologies:
+HTML5
+
+Description:
+A registration form with text, number, email, password, radio buttons, date-time picker, address field, a grouped drop-down list (optgroup), checkboxes, and Submit/Reset buttons.
+
+Concepts Used:
+form, input types (text, number, email, password, radio, checkbox, datetime-local, submit, reset), label, select/optgroup
+
+How to Run:
+Open Practical_6.html in a web browser (keep the other files in this folder alongside it).
