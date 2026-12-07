@@ -1,0 +1,17 @@
+Practical No.: 5
+File: Practical_5.html
+
+Aim:
+To embed multimedia (images, audio and video) in a web page.
+
+Tools / Technologies:
+HTML5
+
+Description:
+An event page with a background image, three images, an audio player and a video player, using the browser's built-in controls.
+
+Concepts Used:
+Background image, img tag, audio tag with controls, video tag with controls and size attributes
+
+How to Run:
+Open Practical_5.html in a web browser (keep the other files in this folder alongside it).
