@@ -1,0 +1,17 @@
+Practical No.: 15
+File: Practical_15.html
+
+Aim:
+To create a responsive web page using the viewport meta tag, relative units and media queries.
+
+Tools / Technologies:
+HTML5, CSS3
+
+Description:
+A news page that adapts to different screen sizes. On small screens the layout is a single column; at 600px and above the navigation becomes a row and the news cards form two columns.
+
+Concepts Used:
+viewport meta, media queries, rem/vw/% units, flexbox, responsive layout, :hover
+
+How to Run:
+Open Practical_15.html in a web browser (keep the other files in this folder alongside it).
