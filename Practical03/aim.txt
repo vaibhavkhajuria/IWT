@@ -1,0 +1,17 @@
+Practical No.: 3
+File: Practical_3.html
+
+Aim:
+To design a department web page using semantic HTML tags and relative (in-page) links.
+
+Tools / Technologies:
+HTML5
+
+Description:
+A department page built with header, nav, section, article, aside and footer. The navigation menu uses in-page links to sections, and the page includes images, a quotation and a mailto link.
+
+Concepts Used:
+Semantic elements, relative/anchor links with ids, img, hr, q, mailto link, nested lists
+
+How to Run:
+Open Practical_3.html in a web browser (keep the other files in this folder alongside it).
