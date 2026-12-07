@@ -1,0 +1,17 @@
+Practical No.: 13
+File: Practical_13.html
+
+Aim:
+To design card layouts using the CSS box model.
+
+Tools / Technologies:
+HTML5, CSS3
+
+Description:
+Three pricing cards built with width, height, margin, padding, border and border-radius, plus a box-sizing comparison (content-box vs border-box) and a demo of border styles and margin shorthand.
+
+Concepts Used:
+Box model, margin, padding, border, border-radius, box-sizing, inline-block, border-style
+
+How to Run:
+Open Practical_13.html in a web browser (keep the other files in this folder alongside it).
