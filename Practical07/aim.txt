@@ -1,0 +1,17 @@
+Practical No.: 7
+File: Practical_7.html
+
+Aim:
+To improve the registration form using grouping and built-in HTML form validation.
+
+Tools / Technologies:
+HTML5
+
+Description:
+The registration form is divided into Personal Information and Academic Information using fieldset and legend. Fields use required, minlength, maxlength, pattern, placeholder and label-for association, and the address is a textarea.
+
+Concepts Used:
+fieldset/legend, label for/id, required, minlength/maxlength, pattern, placeholder, textarea, select/optgroup
+
+How to Run:
+Open Practical_7.html in a web browser (keep the other files in this folder alongside it).
