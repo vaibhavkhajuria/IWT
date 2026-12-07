@@ -1,0 +1,17 @@
+Practical No.: 17
+File: Practical_17.html
+
+Aim:
+To apply CSS transforms, transitions and keyframe animations.
+
+Tools / Technologies:
+HTML5, CSS3
+
+Description:
+A landing page where the heading fades in using keyframes, the button pulses continuously, and the cards and their images move, rotate and scale smoothly on hover.
+
+Concepts Used:
+transform (translate, scale, rotate), transition, @keyframes, animation, :hover, flexbox
+
+How to Run:
+Open Practical_17.html in a web browser (keep the other files in this folder alongside it).
